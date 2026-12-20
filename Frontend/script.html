@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Database Management</title>
+    <link rel="stylesheet" href="./script.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="main">
+            <button id="tablecreation" type="button">Create New Table</button>
+
+            <form style="display: none;" id="tableForm">
+                <h2>Create Table</h2>
+
+                <label for="tableName">Table Name:</label>
+                <input type="text" id="tableName">
+                <br><br>
+
+                <div id="fieldContainer"></div>
+
+                <button id="addFieldNames" type="button">Add Field Names</button>
+                <br><br>
+
+                <button id="tableCreated" type="button">Create Table</button>
+            </form>
+
+            <div id="tableDetails" style="display: none;">
+                <h2 id="selectedTableName"></h2>
+
+                <h3>Fields</h3>
+                <div id="fieldDetails"></div>
+
+                <h3>Insert Values</h3>
+
+                <div id="insertForm"></div>
+
+                <button type="button" id="insertBtn">Insert Value</button>
+
+                <h3>Records</h3>
+                <div id="recordDetails"></div>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <h2>Tables</h2>
+            <div id="tableList"></div>
+        </div>
+
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./script.js"></script>
+
+</body>
+</html>

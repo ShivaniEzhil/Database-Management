@@ -1,0 +1,85 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 30px;
+    gap: 30px;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+    min-width: 0;
+}
+
+#tablecreation {
+    padding: 12px 20px;
+    cursor: pointer;
+    height: auto;
+}
+
+#tableForm,
+#tableDetails {
+    width: 100%;
+}
+
+#tableForm input,
+#insertForm input {
+    padding: 8px;
+    margin: 5px 0;
+}
+
+#tableForm button,
+#insertBtn {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+#fieldDetails p {
+    margin: 10px 0;
+}
+
+#recordDetails div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+#recordDetails button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.sidebar {
+    flex: 0 0 220px;
+    padding: 20px;
+    border-left: 1px solid gray;
+    min-height: 300px;
+}
+
+#tableList div {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #eeeeee;
+    cursor: pointer;
+}
+
+#tableList div:hover {
+    background-color: #dcdcdc;
+}
