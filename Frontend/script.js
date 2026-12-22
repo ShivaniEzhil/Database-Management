@@ -167,7 +167,6 @@ const fetchTableDetails = async (id) => {
 
         selectedTableName.textContent = table.tableName;
 
-        // Display fields
         fieldDetails.innerHTML = '';
 
         fields.forEach(field => {
@@ -179,7 +178,6 @@ const fetchTableDetails = async (id) => {
             fieldDetails.appendChild(fieldItem);
         });
 
-        // Display records
         recordDetails.innerHTML = '';
 
         records.forEach(record => {
@@ -226,7 +224,6 @@ insertBtn.addEventListener('click', async () => {
         values[input.name] = input.value;
     });
 
-    // Add the validation here
     const hasEmptyValue = Object.values(values).some(
         value => value.trim() === ''
     );
